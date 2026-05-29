@@ -1,0 +1,4 @@
+﻿id,key,name,description
+obj_carbon,carbon,Net Carbon,Objective for net carbon delta
+obj_economy,economy,NPV,Economic objective
+obj_land,land,Land Efficiency,Spatial efficiency objective

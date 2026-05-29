@@ -1,0 +1,7 @@
+﻿id,tool_id,inputs,outputs
+io_rhino_select,rhino.select_curves,curve_ids,centerlines
+io_gh_a1,gh.run_definition,centerlines;FAR;road_count;road_step_length;road_simplify,parcel_ids;road_ids
+io_gh_a2,gh.run_definition:A2,parcel_ids;pattern_seed;sequence_seed;angle_seed;concave_subdiv_seed;support_building_seed,brep_ids
+io_geom_vars,geometry.derive_vars,brep_ids,A_roof;A_facade_south;A_envelope;V_building;GFA
+io_eval,eval.carbon_econ,geometry_vars;thermal_params;scenario,deltaC;NPV;land_eff
+io_opt,optimize.nsga3,bounds;objectives;constraints,pareto_solutions

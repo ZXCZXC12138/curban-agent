@@ -1,0 +1,26 @@
+﻿id,key,unit,role,variable_type,description
+var_deltaC,deltaC,kgCO2,output,Metric,Net carbon delta
+var_E_grid,E_grid,kWh,input,Energy,Grid electricity
+var_E_heat,E_heat,kWh,input,Energy,Heat energy
+var_E_pv,E_pv,kWh,input,Energy,PV/T energy
+var_EF_grid,EF_grid,kgCO2/kWh,input,Scenario,Grid emission factor
+var_EF_heat,EF_heat,kgCO2/kWh,input,Scenario,Heat emission factor
+var_A_roof,A_roof,m2,input,Geometry,Roof area
+var_rho_pvt_roof,rho_pvt_roof,ratio,input,Thermal,PV/T coverage ratio
+var_eta_pvt,eta_pvt,ratio,input,Thermal,PV/T efficiency
+var_G_annual,G_annual,kWh/m2·a,input,Scenario,Annual solar radiation
+var_p_elec,p_elec,CNY/kWh,input,Scenario,Electricity price
+var_p_carbon,p_carbon,CNY/tonCO2,input,Scenario,Carbon price
+var_NPV,NPV,CNY,output,Metric,Net present value
+var_land_eff,land_eff,ratio,output,Metric,Land efficiency
+var_geometry_vars,geometry_vars,,artifact,Artifact,Derived geometry variables bundle
+var_thermal_params,thermal_params,,artifact,Artifact,Thermal parameter bundle
+var_scenario,scenario,,artifact,Artifact,Scenario constants bundle
+var_bounds,bounds,,artifact,Artifact,Optimization bounds
+var_objectives,objectives,,artifact,Artifact,Objectives bundle
+var_constraints,constraints,,artifact,Artifact,Constraints bundle
+var_pareto,pareto_solutions,,artifact,Artifact,Pareto solutions
+var_centerlines,centerlines,,artifact,Artifact,Rhino centerlines
+var_parcel_ids,parcel_ids,,artifact,Artifact,Parcel curves
+var_road_ids,road_ids,,artifact,Artifact,Road curves
+var_brep_ids,brep_ids,,artifact,Artifact,Brep ids

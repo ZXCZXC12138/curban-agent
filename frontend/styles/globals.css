@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Google+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  /* Google Material 3 风格色板 */
+  --bg-app: #f0f4f9;       /* 浅灰背景 */
+  --bg-surface: #ffffff;   /* 卡片白底 */
+  --bg-container: #e7f0fe; /* 浅蓝容器 */
+  
+  --color-primary: #0b57d0; /* Google Blue */
+  --color-primary-bg: #d3e3fd;
+  --color-on-primary: #ffffff;
+  
+  --text-main: #1f1f1f;
+  --text-secondary: #444746;
+  --text-muted: #757575;
+  
+  --border-subtle: #e0e3e7;
+  --border-focus: #0b57d0;
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-float: 0 8px 24px rgba(0, 0, 0, 0.08);
+  
+  --radius-lg: 1.5rem; /* 24px 大圆角 */
+  --radius-md: 1rem;   /* 16px */
+  --radius-sm: 0.75rem; /* 12px */
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: 'Google Sans', 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+/* 字体工具 */
+.font-mono { font-family: 'JetBrains Mono', monospace; }
+
+/* 滚动条 */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c7c7c7; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #a0a0a0; }
+
+/* 动效 */
+.fade-in-up {
+  animation: fadeInUp 0.4s cubic-bezier(0.2, 0.0, 0, 1.0) forwards;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Material 风格按钮/卡片 */
+.material-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-subtle);
+}
+
+.material-btn {
+  transition: all 0.2s ease;
+}
+.material-btn:hover {
+  background-color: rgba(11, 87, 208, 0.08);
+}
+.material-btn:active {
+  background-color: rgba(11, 87, 208, 0.12);
+}

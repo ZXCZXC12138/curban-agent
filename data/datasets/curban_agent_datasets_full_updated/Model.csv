@@ -1,0 +1,4 @@
+﻿id,key,name,description
+model_carbon,carbon_model,Carbon Model,Compute deltaC from energy flows
+model_economy,economy_model,Economic Model,Compute NPV from revenues and costs
+model_land,land_model,Land Model,Compute land efficiency

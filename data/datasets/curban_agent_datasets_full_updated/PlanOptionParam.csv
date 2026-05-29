@@ -1,0 +1,6 @@
+﻿id,name,value,unit,role,source,plan_id,parameter_key
+PV_SC_DEFAULT_EF_grid,EF_grid_value,0.5,kgCO2/kWh,ScenarioDefault,seed,PO_Naiman_RealSite_A,EF_grid
+PV_SC_DEFAULT_EF_heat,EF_heat_value,0.3,kgCO2/kWh,ScenarioDefault,seed,PO_Naiman_RealSite_A,EF_heat
+PV_SC_DEFAULT_G_annual,G_annual_value,1500,kWh/m2·year,ScenarioDefault,seed,PO_Naiman_RealSite_A,G_annual
+PV_SC_DEFAULT_p_elec,p_elec_value,0.8,CNY/kWh,ScenarioDefault,seed,PO_Naiman_RealSite_A,p_elec
+PV_SC_DEFAULT_p_carbon,p_carbon_value,50,CNY/tonCO2,ScenarioDefault,seed,PO_Naiman_RealSite_A,p_carbon

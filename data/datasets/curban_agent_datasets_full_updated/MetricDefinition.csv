@@ -1,0 +1,4 @@
+﻿id,name,unit,category,description
+metric_deltaC,deltaC,kgCO2,carbon,Net carbon delta
+metric_NPV,NPV,CNY,economy,Net present value
+metric_land_eff,land_eff,ratio,land,Land efficiency

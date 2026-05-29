@@ -1,0 +1,17 @@
+﻿equation_id,variable_id
+ eq_carbon,var_E_grid
+ eq_carbon,var_EF_grid
+ eq_carbon,var_E_heat
+ eq_carbon,var_EF_heat
+ eq_carbon,var_E_pv
+ eq_carbon,var_deltaC
+ eq_pv,var_A_roof
+ eq_pv,var_rho_pvt_roof
+ eq_pv,var_eta_pvt
+ eq_pv,var_G_annual
+ eq_pv,var_E_pv
+ eq_npv,var_E_pv
+ eq_npv,var_p_elec
+ eq_npv,var_deltaC
+ eq_npv,var_p_carbon
+ eq_npv,var_NPV

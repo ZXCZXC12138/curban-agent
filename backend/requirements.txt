@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+langgraph
+neo4j
+pandas
+numpy

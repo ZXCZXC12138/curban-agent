@@ -1,0 +1,5 @@
+﻿pattern_id,slot_key,role,strategy,rec_min,rec_max,tunable,priority,rationale
+ENERGY_FIRST,FAR,core,range,0.9,1.2,true,high,Energy-first prefers compactness with controlled FAR.
+ENERGY_FIRST,building_depth,core,range,20,80,true,medium,Maintain thermal mass while preserving daylight.
+BALANCED_DEFAULT,FAR,core,range,0.6,1.0,true,medium,Balanced density range.
+BALANCED_DEFAULT,building_depth,core,range,15,60,true,medium,Balanced depth range.

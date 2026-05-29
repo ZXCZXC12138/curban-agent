@@ -1,0 +1,6 @@
+﻿constant_id,name,value,unit
+1,EF_grid,0.5,kgCO2/kWh
+2,EF_heat,0.3,kgCO2/kWh
+3,G_annual,1500,kWh/m2·year
+4,p_elec,0.8,CNY/kWh
+5,p_carbon,50,CNY/tonCO2

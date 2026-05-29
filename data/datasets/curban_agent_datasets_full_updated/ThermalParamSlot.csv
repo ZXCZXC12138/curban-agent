@@ -1,0 +1,7 @@
+﻿param_id,module,key,type,unit,min_value,max_value,role,strategy,rec_min,rec_max,tunable,priority,description
+1,Energy,COP_hp,float,,2.5,4.5,thermal_core,range,2.8,4.2,true,high,热泵性能系数
+2,Building,U_wall,float,W/m2·K,0.2,0.5,thermal_core,range,0.25,0.4,true,high,外墙传热系数
+3,Energy,PV/T_efficiency,float,%,10,30,thermal_core,range,15,30,true,high,PV/T 发电效率
+4,Building,U_roof,float,W/m2·K,0.2,0.5,thermal_core,range,0.2,0.35,true,high,屋面传热系数
+5,Building,n_infiltration,float,1/h,0.2,2.0,thermal_micro,range,0.3,1.0,true,medium,渗透换气次数
+6,Energy,boiler_efficiency,float,ratio,0.7,0.95,thermal_micro,range,0.8,0.9,true,medium,锅炉效率

@@ -1,0 +1,4 @@
+﻿model_id,equation_id
+model_carbon,eq_carbon
+model_carbon,eq_pv
+model_economy,eq_npv

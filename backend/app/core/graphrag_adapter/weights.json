@@ -1,0 +1,19 @@
+{
+  "semantic_weight": 0.8,
+  "hop_weight": 0.4,
+  "constraint_weight": 1.2,
+  "param_weight": 1,
+  "clause_weight": 1.1,
+  "tool_weight": 0.5,
+  "severity_weights": {
+    "high": 1.5,
+    "medium": 1,
+    "low": 0.5,
+    "default": 1
+  },
+  "authority_weights": {
+    "national": 1.5,
+    "regional": 1.2,
+    "default": 1
+  }
+}

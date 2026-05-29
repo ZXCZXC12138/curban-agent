@@ -1,0 +1,1 @@
+CREATE (:DesignPattern {pattern_id: 'ENERGY_FIRST', mode_name: '能源优先型', tags: ['severe_cold', 'pvt', 'net_zero'], core_params: ['rho_pvt_roof: [0.6, 0.9]', 'rho_bipv_south: [0.3, 0.4]'], form_params: ['FAR: [0.8, 1.2]', 'building_depth: [10, 100]'], thermal_params: ['COP_hp: [3.0, 4.0]', 'U_wall: [0.25, 0.35]', 'U_roof: [0.2, 0.3]'])

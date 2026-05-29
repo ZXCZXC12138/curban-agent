@@ -1,0 +1,3 @@
+﻿id,pattern_id,content
+pc_energy_first,ENERGY_FIRST,Energy-first pattern prioritizes PV/T coverage and envelope performance to minimize carbon.
+pc_balanced_default,BALANCED_DEFAULT,Balanced pattern targets moderate PV/T coverage with stable form and thermal settings.

@@ -1,0 +1,9 @@
+﻿variable_id,source_type,source_key
+var_EF_grid,ScenarioConstant,EF_grid
+var_EF_heat,ScenarioConstant,EF_heat
+var_G_annual,ScenarioConstant,G_annual
+var_p_elec,ScenarioConstant,p_elec
+var_p_carbon,ScenarioConstant,p_carbon
+var_rho_pvt_roof,ThermalParamSlot,PV/T_coverage_ratio
+var_eta_pvt,ThermalParamSlot,PV/T_efficiency
+var_A_roof,GeometryVar,A_roof

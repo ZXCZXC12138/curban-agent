@@ -1,0 +1,3 @@
+﻿id,pattern_id,content
+tc_energy_first,ENERGY_FIRST,Energy-first thermal policy emphasizes higher COP and tighter U-values while expanding PV/T range.
+tc_balanced_default,BALANCED_DEFAULT,Balanced thermal policy keeps COP and U-values in mid-range to avoid overfitting.

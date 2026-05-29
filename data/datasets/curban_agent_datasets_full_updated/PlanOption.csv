@@ -1,0 +1,2 @@
+﻿id,name,description,scenario_id,climate_id,pattern_id
+PO_Naiman_RealSite_A,Naiman Plan Option A,Seed plan option,SC_DEFAULT,CZ_SEVERE_COLD,ENERGY_FIRST

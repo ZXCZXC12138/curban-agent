@@ -1,0 +1,4 @@
+﻿id,latex,signature,description
+eq_carbon,\u0394C = E_grid*EF_grid + E_heat*EF_heat - E_pv*0.05,deltaC(E_grid,EF_grid,E_heat,EF_heat,E_pv),Net carbon equation
+eq_pv,E_pv = A_roof * rho_pvt_roof * \u03b7_pvt * G_annual / 1000,E_pv(A_roof,rho_pvt_roof,eta_pvt,G_annual),PV/T generation
+eq_npv,NPV = E_pv * p_elec * 20 - \u0394C * p_carbon,NPV(E_pv,p_elec,deltaC,p_carbon),Economic NPV

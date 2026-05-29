@@ -1,0 +1,5 @@
+﻿pattern_id,slot_key,role,strategy,rec_min,rec_max,tunable,priority,rationale
+ENERGY_FIRST,PV/T_coverage_ratio,thermal_core,range,0.6,0.9,true,high,Maximize PV/T to reduce deltaC.
+ENERGY_FIRST,COP_hp,thermal_core,range,3.2,4.2,true,high,Prefer higher COP.
+BALANCED_DEFAULT,PV/T_coverage_ratio,thermal_core,range,0.4,0.7,true,medium,Balanced PV/T range.
+BALANCED_DEFAULT,COP_hp,thermal_core,range,2.8,3.2,true,medium,Stable COP range.

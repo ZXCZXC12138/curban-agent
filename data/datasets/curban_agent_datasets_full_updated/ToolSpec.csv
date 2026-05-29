@@ -1,0 +1,7 @@
+﻿id,name,stage,inputs,outputs,preconditions
+rhino.select_curves,Rhino Select Curves,GEOMETRY_A1,curve_ids,centerlines,Rhino connected or mock ids
+gh.run_definition,Grasshopper Run Definition,GEOMETRY_A1,centerlines;params,parcel_ids;road_ids,Rhino.Compute or mock
+gh.run_definition:A2,Grasshopper Run Definition A2,GEOMETRY_A2,parcel_ids;seeds,brep_ids,Rhino.Compute or mock
+geometry.derive_vars,Geometry Derive Vars,DERIVE_VARS,brep_ids,geometry_vars,Valid brep ids
+eval.carbon_econ,Evaluate Carbon/Economy,EVAL,geometry_vars;thermal_params;scenario,metrics,Complete inputs
+optimize.nsga3,Optimize Pareto,PARETO,bounds;objectives,pareto_solutions,Constraints and bounds

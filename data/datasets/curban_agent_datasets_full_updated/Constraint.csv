@@ -1,0 +1,5 @@
+﻿id,name,parameter_key,comparison_op,limit_value,limit_value2,severity,source
+cons_deltaC,Net carbon must be <= 0,deltaC,<=,0,,high,policy
+cons_U_wall,U_wall should be <= 0.5,U_wall,<=,0.5,,medium,seed
+cons_COP_hp,COP_hp should be >= 2.8,COP_hp,>=,2.8,,medium,seed
+cons_PVT_eff,PV/T_efficiency between 10 and 30,PV/T_efficiency,between,10,30,low,seed

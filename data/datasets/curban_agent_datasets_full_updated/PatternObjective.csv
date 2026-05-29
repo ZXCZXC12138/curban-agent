@@ -1,0 +1,7 @@
+﻿pattern_id,objective_id
+ENERGY_FIRST,obj_carbon
+ENERGY_FIRST,obj_economy
+ENERGY_FIRST,obj_land
+BALANCED_DEFAULT,obj_carbon
+BALANCED_DEFAULT,obj_economy
+BALANCED_DEFAULT,obj_land

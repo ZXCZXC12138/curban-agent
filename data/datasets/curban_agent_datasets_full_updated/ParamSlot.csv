@@ -1,0 +1,53 @@
+﻿param_id,module,key,type,unit,min_value,max_value,role,strategy,rec_min,rec_max,tunable,priority,description
+1,Road,pattern_seed,int,,0,10,seed_free,free,0,10,true,low,Pattern seed for road generation
+2,Road,road_step_length,float,m,30,100,core,range,40,80,true,medium,Step length (longer means straighter)
+3,Road,road_simplify,float,,10,50,core,range,15,40,true,medium,Line simplification factor
+4,Road,road_count,int,,1,6,micro,range,2,5,true,medium,Approx internal road count
+5,Building,FAR,float,ratio,0,5,core,range,0.6,1.5,true,high,Floor area ratio
+6,Building,building_depth,float,m,10,100,core,range,15,80,true,medium,Building depth
+7,Residential,residential_far,float,ratio,0.8,2.0,core,range,1.0,1.6,true,medium,Residential FAR
+8,Residential,residential_ground_commercial,bool,,0,1,core,fix,0,1,false,low,Ground floor commercial toggle
+9,Villa,villa_pattern_seed,int,,0,10,seed_free,free,0,10,true,low,Villa pattern seed
+10,Villa,villa_far,float,ratio,0.1,0.15,core,range,0.1,0.15,true,medium,Villa FAR
+11,Villa,villa_position_seed,int,,0,100,seed_free,free,0,100,true,low,Villa position seed
+12,Villa,villa_angle_seed,int,,0,100,seed_free,free,0,100,true,low,Villa angle seed
+13,OfficeCourtyard,office_courtyard_pattern_seed,int,,0,10,seed_free,free,0,10,true,low,Office courtyard pattern seed
+14,OfficeCourtyard,office_courtyard_far,float,ratio,0,3.0,core,range,0.8,2.0,true,medium,Office courtyard FAR
+15,OfficeCourtyard,office_plot_split_seed,int,,0,100,seed_free,free,0,100,true,low,Plot split seed
+16,OfficeCourtyard,office_building_split_seed,int,,0,100,seed_free,free,0,100,true,low,Building split seed
+17,OfficeCourtyard,office_floor_seed,int,,0,100,seed_free,free,0,100,true,low,Floor seed
+18,Park,park_pattern_seed,int,,0,10,seed_free,free,0,10,true,low,Park pattern seed
+19,Park,park_boardwalk_curve,geometry,,,,,,,,false,low,Boardwalk curve geometry input
+20,Park,park_lake_curve,geometry,,,,,,,,false,low,Lake curve geometry input
+21,Park,park_main_entry_point,geometry,,,,,,,,false,low,Main entry point
+22,Park,park_plaza_point,geometry,,,,,,,,false,low,Plaza point
+23,Parking,parking_green_width,float,m,0,10,micro,range,2,6,true,low,Green width
+24,Parking,parking_ring_road_width,float,m,0,10,micro,range,4,8,true,low,Ring road width
+25,Parking,parking_spacing_road_width,float,m,0,10,micro,range,3,6,true,low,Spacing road width
+26,Parking,parking_space_width,float,m,0,10,micro,range,2.4,3.0,true,low,Parking space width
+27,Parking,parking_space_length,float,m,0,10,micro,range,5.0,6.0,true,low,Parking space length
+28,Parking,parking_greenbelt_width,float,m,0,10,micro,range,1.5,3.0,true,low,Greenbelt width
+29,Parking,parking_turn_radius,float,m,5,10,micro,range,6,9,true,low,Turn radius
+30,Parking,parking_entry_count,int,,0,5,micro,range,1,3,true,low,Entry count
+31,Commercial,commercial_pattern_seed,int,,0,10,seed_free,free,0,10,true,low,Commercial pattern seed
+32,Commercial,commercial_street_width,float,m,0,10,core,range,4,8,true,medium,Street width
+33,Commercial,commercial_frontage_width,float,m,10,30,core,range,12,24,true,medium,Frontage width
+34,Commercial,commercial_depth_min,float,m,10,20,core,range,12,18,true,medium,Min depth
+35,Commercial,commercial_depth_max,float,m,10,50,core,range,18,40,true,medium,Max depth
+36,Commercial,commercial_floor_min,int,floor,1,5,micro,range,1,3,true,low,Min floors
+37,Commercial,commercial_floor_max,int,floor,1,10,micro,range,3,8,true,low,Max floors
+38,OfficePark,office_park_pattern_seed,int,,0,10,seed_free,free,0,10,true,low,Office park pattern seed
+39,OfficePark,office_park_road_width,float,m,6,10,core,range,6,8,true,medium,Road width
+40,OfficePark,office_park_coverage_min,float,ratio,0.1,0.3,core,range,0.12,0.25,true,medium,Min coverage
+41,OfficePark,office_park_coverage_max,float,ratio,0.1,0.6,core,range,0.2,0.5,true,medium,Max coverage
+42,OfficePark,office_park_scale_seed,int,,0,100,seed_free,free,0,100,true,low,Scale seed
+43,OfficePark,office_park_concave_split_seed,int,,0,100,seed_free,free,0,100,true,low,Concave split seed
+44,OfficePark,office_park_depth,float,m,10,100,core,range,20,80,true,medium,Building depth
+45,OfficePark,office_park_spacing_factor,float,,1,5,micro,range,1.5,3.5,true,low,Spacing factor
+46,Industry,industry_pattern_seed,int,,0,10,seed_free,free,0,10,true,low,Industry pattern seed
+47,Industry,industry_far,float,ratio,0.5,1.5,core,range,0.6,1.2,true,high,Industry FAR
+48,Industry,industry_road_count,int,,1,6,micro,range,2,5,true,medium,Internal road count
+49,Industry,industry_sequence_seed,int,,0,100,seed_free,free,0,100,true,low,Sequence seed
+50,Industry,industry_angle_seed,int,,0,100,seed_free,free,0,100,true,low,Angle seed
+51,Industry,industry_concave_subdiv_seed,int,,0,100,seed_free,free,0,100,true,low,Concave subdiv seed
+52,Industry,industry_support_seed,int,,0,20,seed_free,free,0,20,true,low,Support building seed
